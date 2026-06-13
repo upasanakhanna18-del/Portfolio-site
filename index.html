@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+        <h1>Welcome to Upasana's Portfolio</h1>
+        <p> Web Developer | Designer | Problem Solver</p>
+    </header>
+    <nav> 
+        <a href="#about"> About Me</a>
+        <a href="#skills">My Skills</a>
+        <a href="#projects">My Projects</a>
+        <a href="#contact">Get In Touch</a>
+    </nav>
+    <main> 
+        <section id="about" class="section1">
+            <h2>About Me</h2>
+            <p> Hi there ! Iam Upasana , and I'm passionate about creating amazing web experiences. I love solving problems with code and bringing creative ideas to life through technology.</p>
+            <p> When I'm not coding you can find me dancing, playing games. I believe that great websites combine beautiful design with powerful functionality. </p>
+
+        </section>
+        <section id="skills" class="section2">
+            <h2>My Skills</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Technology</th>
+                        <th>Skill Level</th>
+                        <th>Experience</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML Boilerplate</td>
+                        <td>Intermediate</td>
+                        <td>5 Years</td>
+                    </tr>
+                    <tr>
+                        <td>CSS structural layer</td>
+                        <td>Moderate</td>
+                        <td>4 Years</td>
+                        
+                    </tr>
+                    <tr> 
+                        <td>JavaScript DOM</td>
+                        <td>Basic</td>
+                        <td> 3 Years</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="projects" class="section3">
+            <h2>My Projects</h2>
+            <article class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p> My very first website built with HTML. Features sematic markup, responsive design , and modern web standards.</p>
+                <p><strong>Technologies: </strong><span>HTML5 , CSS3</span></p>
+                <p><strong>Status: </strong><span>Completed Today!!</span></p>
+            </article>
+        </section>
+        <section id="contact" class="section4">
+            <h2> Get In Touch</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="name">Your Name: </label>
+                    <input type="text" id="name" placeholder="upasana" required>
+                </div>
+                <div> 
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="name@example.com">
+                </div>
+                <div>
+                    <label for="male">Male:</label>
+                    <input type="radio" id="male" name="gender">
+                    <label for="female">Female:</label>
+                    <input type="radio" id="female" name="gender">
+                </div>
+                <div>
+                    <label for="subjet">Subject:</label>
+                    <select name="subject">
+                        <option value="project">New Project</option>
+                        <option value="question">Question</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit">Send message</button>
+            </form>
+        </section> 
+       </main>
+    
+</body>
+</html>

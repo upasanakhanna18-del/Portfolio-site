@@ -1,0 +1,112 @@
+ body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.7;
+    color:black;
+    background:scroll;
+
+ }
+ header{
+    background: linear-gradient(135deg , #2b6cb0 0% , #4c51bf 100%);
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+ }
+ nav{
+    background: #1a202c;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+ }
+ nav a{
+    color: #edf2f7;
+    margin: 0px 10px;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+ }
+ nav a:hover{
+    background: white;
+    color: black;
+ }
+ main{
+    max-width: 860px;
+    margin: 0 auto;
+    padding:25px;
+ }
+ section{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 30px;
+    background-color: rgb(255,255,255);
+    border-radius: 15px;
+    box-shadow: 4px 4px 15px 1px#333;
+    scroll-margin-top: 60px;
+ }
+ section h2{
+    color: #2b6cb0;
+    border-bottom: 2px solid #b5c6dd;
+    padding-bottom: 8px;
+ }
+ section table{
+    width: 100%;
+    margin: 20px auto;
+    font-size: 18px;
+ }
+ #skills th , #skills td{
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #b5c6dd;
+ }
+ #skills th{
+    background-color: #ebf8ff;
+    color: #2b6cb0;
+    font-weight: 600;
+ }
+ #skills tr:hover{background-color: #ececec;}
+ form{
+    max-width: 100%;
+    margin: 20px 0;
+    margin-bottom: 25px;
+ }
+ label{
+    display:inline-block;
+    font-weight: 550;
+    color: rgb(84,84,84);
+ }
+ .gender-label{
+    display:inline;
+    cursor: pointer;
+ }
+ input[type="text"],input[type="email"] select , textarea{
+    width:80%;
+    padding: 15px;
+    border: 1px solid #b8b7b7;
+    border-radius: 8px;
+    background: #ffffff;
+    margin-top: 10px;
+ }
+ #gender-container{
+    border:1px solid #b8b7b7;
+    border-radius: 8px;
+    background-color: rgb(208,221,234);
+    padding: 15px;
+ }
+ input[type="radio"]{
+    margin-right: 16px;
+    cursor: pointer;
+ }
+ input[type="submit"]{
+    background: rgb(35,105,125);
+    padding: 15px 23px;
+    color: white;
+    border-radius: 10px;
+    font-weight: 500;
+    border: 2px solid rgb(35,105,125);
+ }
+ button[type="submit"]:hover{
+    background-color: white;
+    color: rgb(35,105,125);
+    border: 2px solid rgb(35,105,125);
+
+ }
+ 
